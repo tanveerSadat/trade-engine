@@ -9,6 +9,12 @@ python -m venv venv
 source venv/bin/activate # Mac/Linux
 venv\Scripts\activate # Windows
 
+## Setup
+
+1. Get/Setup .env with API key and Secret key from Alpaca
+2. Install requirements
+pip install -r requirements.txt
+
 ## Architecture
 
 The system is separated into layers:

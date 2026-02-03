@@ -1,6 +1,7 @@
 from datetime import datetime
 from core.models import PriceBar
 
+paper_endpoint = "https://paper-api.alpaca.markets/v2"
 
 bar = PriceBar(
 symbol="AAPL",
